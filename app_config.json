@@ -1,0 +1,18 @@
+{
+  "search_endpoint": "insurance_rag_search_endpoint",
+  "index_name": "insurance_rag.gold.insurance_policy_self_managed_index",
+  "vector_source_table": "insurance_rag.gold.insurance_chunk_embeddings",
+  "embedding_model": "system.ai.qwen3-embedding-0-6b",
+  "embedding_config_version": "qwen3_default_v1",
+  "chat_model": "sarvam-105b",
+  "published_chunks_view": "insurance_rag.gold.published_retrieval_chunks",
+  "documents_table": "insurance_rag.raw.document_versions",
+  "premium_view": "insurance_rag.gold.policy_premium_rates",
+  "warehouse_id": "3229876c92653d8d",
+  "candidate_k": 15,
+  "fusion_k": 20,
+  "final_k": 5,
+  "use_hyde": true,
+  "max_policies_per_request": 3,
+  "max_context_characters": 60000
+}
