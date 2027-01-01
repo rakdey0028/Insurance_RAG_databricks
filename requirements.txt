@@ -7,3 +7,5 @@ databricks-sdk
 databricks-ai-search
 pandas
 databricks-openai
+databricks-langchain
+langchain-openai

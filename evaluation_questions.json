@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is the waiting period for pre-existing diseases?",
+    "relevant_chunk_ids": ["71dea10856814d61c424c417be25bb5ac2fbdf7167738884386b46b9041f4444","07c0fbeba861c9051f0c024ea7fc7646dd2ed0143807af90fc8186a4004c7b7d"]
+  },
+  {
+    "question": "Under what conditions can the diabetes or hypertension waiting period be waived?",
+    "relevant_chunk_ids": ["e77ae375211fd56821d7a595cdbd162f23466f3b71a76a5a2b7e1ea05eeb0be9"]
+  }
+]
